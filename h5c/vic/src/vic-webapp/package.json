@@ -67,7 +67,7 @@
     "@types/node": "^12.11.1",
     "@typescript-eslint/eslint-plugin": "5.27.1",
     "@typescript-eslint/parser": "5.27.1",
-    "cypress": "13.3.2",
+    "cypress": "16.5.0",
     "eslint": "^8.44.0",
     "@angular/language-service": "6.1.10",
     "@types/jasminewd2": "~2.0.3",
